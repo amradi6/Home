@@ -20,8 +20,7 @@ jobs:
           cache: npm
 
       - run: npm ci
-      - run: npm run build -- --configuration production --base-href "/Home/" && cp dist/first-app/browser/index.html dist/first-app/browser/404.html
-
+      - run: npm run build -- --configuration production --base-href "/" && cp dist/first-app/browser/index.html dist/first-app/browser/404.html
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v4
