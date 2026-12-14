@@ -17,6 +17,7 @@ import {RouterLink, RouterOutlet} from '@angular/router';
     </main>
   `,
   imports: [RouterLink, RouterOutlet],
+  styleUrl: './app.css',
 })
 export class App {
   title = 'homes';
